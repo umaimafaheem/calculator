@@ -1,0 +1,85 @@
+input{
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    width: 80px;
+    border-radius: 15px;
+    
+}
+.table{
+    margin-top: 60px;
+
+    
+}
+
+     body {
+  background-image: url("https://pikwizard.com/pw/medium/acae7b1b45ea7a91874821809dafaf9f.jpg");
+  background-size: cover;
+  background-position: center;
+}
+body {
+    margin: 0;
+    background-image: url("https://png.pngtree.com/background/20210712/original/pngtree-cute-hand-drawn-style-math-education-green-plaid-background-picture-image_1176972.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+/* calculator box */
+.calc {
+    width: 260px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+}
+
+/* display */
+/* .display {
+    width: 100%;
+    height: 50px;
+    background: #ffffffd4;
+    border: none;
+    padding: 10px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    text-align: right;
+} */
+
+/* keys grid */
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* buttons */
+/* button {
+    padding: 12px;
+    background: #ffffffda;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+} */
+
+/* button:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+} */
+
+/* make 0 full width */
+.zero {
+    grid-column: span 4;
+}
+#a{
+    width: 230px;
+    border-radius: 15px;
+}
